@@ -1,6 +1,6 @@
 ## shardbatis2.x使用指南 ##
 ### 运行环境 ###
-  * jdk6.0+:shardbatis使用JDK6.0编译。也可以使用JDK5.0编译
+  * JDK8+:shardbatis使用JDK8编译。
   * mybatis3.0+
 ### 1.配置 ###
   * 添加sharding配置
